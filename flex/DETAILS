@@ -1,11 +1,11 @@
           MODULE=flex
-         VERSION=2.7.9
+         VERSION=2.7.14
           SOURCE=$MODULE-$VERSION.tar.gz
       SOURCE_URL=http://github.com/westes/flex/releases/download/v$VERSION/
-      SOURCE_VFY=sha256:eda7d158abe845c49956554488a0749a637891124824a77ab16dadbe0ce58eb7
+      SOURCE_VFY=sha256:54dac3d7ae3852a0eb863e28beb14d7e9125b53c830dd4d60b1e5b42c62d9acc
         WEB_SITE=http://www.gnu.org/software/flex/flex.html
          ENTERED=20010922
-         UPDATED=20261126
+         UPDATED=20261202
            SHORT="A fast lexical analyser generator"
 
 cat << EOF

@@ -1,12 +1,12 @@
        MODULE=groff
-      VERSION=1.24.2
+      VERSION=1.25.0
        SOURCE=$MODULE-$VERSION.tar.gz
 SOURCE_URL[0]=$GNU_URL/$MODULE
 SOURCE_URL[1]=$MIRRORS_URL
-   SOURCE_VFY=sha256:f9c1efd5bebbe37fc6e1063db7473ce8df1e3e0be4ff0f43ce04fce57e9c5dd9
+   SOURCE_VFY=sha256:24d103a07eb79e418963bce206c8771b649871f83bda2fd4c2e65529c1c56921
      WEB_SITE=http://www.gnu.org/software/groff/groff.html
       ENTERED=20010922
-      UPDATED=20261005
+      UPDATED=20261202
         SHORT="A device-independent document processor/formatter"
 PSAFE=no
 

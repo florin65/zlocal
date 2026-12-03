@@ -1,4 +1,0 @@
-depends %OSSL
-depends libnl3
-depends readline
-depends dbus

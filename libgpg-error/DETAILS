@@ -1,0 +1,15 @@
+        MODULE=libgpg-error
+       VERSION=1.62
+        SOURCE=$MODULE-$VERSION.tar.bz2
+    SOURCE_URL=https://www.gnupg.org/ftp/gcrypt/$MODULE
+    SOURCE_VFY=sha256:d83366a8b18ed79fcd8225bf5711bf7091edde40728b6a490b8ad0a7c012efd7
+      WEB_SITE=http://www.gnupg.org
+       ENTERED=20020212
+       UPDATED=20261208
+         SHORT="Defines common error values for all GnuPG components"
+
+cat << EOF
+This is a library that defines common error values for all GnuPG components.
+Among these are GPG, GPGSM, GPGME, GPG-Agent, libgcrypt, pinentry, SmartCard
+Daemon and possibly more in the future.
+EOF

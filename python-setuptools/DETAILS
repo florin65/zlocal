@@ -1,0 +1,16 @@
+          MODULE=python-setuptools
+         VERSION=84.2.1
+          SOURCE=setuptools-$VERSION.tar.gz
+ SOURCE_URL_FULL=https://files.pythonhosted.org/packages/source/s/setuptools/setuptools-$VERSION.tar.gz
+      SOURCE_VFY=sha256:3ff8b3b5492a0aa66960f4419365a86b84e013070d4313e4d4a6894f5d64d6bc
+SOURCE_DIRECTORY=$BUILD_DIRECTORY/setuptools-$VERSION
+        WEB_SITE=https://pypi.org/project/setuptools/
+         ENTERED=20071221
+         UPDATED=20261212
+        REPLACES=setuptools-3
+           SHORT="Python build backend for Python and extension modules"
+
+cat << EOF
+Setuptools is a Python build backend for building and distributing Python
+packages, including packages with C and C++ extension modules.
+EOF

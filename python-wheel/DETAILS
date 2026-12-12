@@ -1,0 +1,14 @@
+          MODULE=python-wheel
+         VERSION=0.48.0
+          SOURCE=wheel-$VERSION.tar.gz
+ SOURCE_URL_FULL=https://files.pythonhosted.org/packages/source/w/wheel/wheel-$VERSION.tar.gz
+      SOURCE_VFY=sha256:94800765601e9171bf5d58d066e640662842bcedcbab982b2c90787a2c987322
+SOURCE_DIRECTORY=$BUILD_DIRECTORY/wheel-$VERSION
+        WEB_SITE=https://pypi.org/project/wheel/
+         ENTERED=20220110
+         UPDATED=20260821
+           SHORT="A built-package format for Python"
+
+cat << EOF
+A built-package format for Python.
+EOF

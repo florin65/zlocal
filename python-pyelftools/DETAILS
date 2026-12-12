@@ -1,0 +1,15 @@
+          MODULE=python-pyelftools
+         VERSION=0.33
+          SOURCE=pyelftools-$VERSION.tar.gz
+SOURCE_URL_FULL=https://files.pythonhosted.org/packages/a3/11/767522582afab1b884d277de0e6e011640cb9d7292a38694b4b1a1df1ae8/$SOURCE
+      SOURCE_VFY=sha256:660d82dcbeb8e83d1702bd97f223f761625da06111c0cc988eac6b8ab0c1b61f
+SOURCE_DIRECTORY=$BUILD_DIRECTORY/pyelftools-$VERSION
+        WEB_SITE=https://github.com/eliben/pyelftools
+         ENTERED=20261212
+         UPDATED=20261212
+           SHORT="Python library for ELF and DWARF files"
+
+cat << EOF_DESC
+Pyelftools provides Python interfaces for reading ELF files and DWARF debugging
+information.
+EOF_DESC

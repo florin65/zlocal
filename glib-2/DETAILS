@@ -1,0 +1,18 @@
+          MODULE=glib-2
+         VERSION=2.90.3
+          SOURCE=${MODULE%-*}-$VERSION.tar.xz
+SOURCE_DIRECTORY=$BUILD_DIRECTORY/${MODULE%-*}-$VERSION
+      SOURCE_URL=$GNOME_URL/sources/glib/${VERSION%.*}
+      SOURCE_VFY=sha256:03210c169b2e5f122fd7e12070c7423f4fbf9139cecdeb9c6a11ef4d46773574
+        WEB_SITE=http://library.gnome.org/devel/glib
+        REPLACES=gdbus-codegen
+         ENTERED=20020313
+         UPDATED=20261219
+           SHORT="A library of useful C routines for trees, hashes, and lists"
+
+cat << EOF
+GLib is the low-level core library that forms the basis for projects such as
+GTK+ and GNOME. It provides data structure handling for C, portability wrappers,
+and interfaces for such runtime functionality as an event loop, threads, dynamic
+loading, and an object system.
+EOF

@@ -34,13 +34,7 @@
  .PP
  .I rebuild
  .IP
-@@ -51,8 +64,7 @@
- .PP 
- .I fix
- .IP 
+@@ -54,2 +67 @@
 -Check and fix all modules and internal state of lunar. Four methods are available.  The methods can be toggled using lunar\->Option\->Integrity Checking.  A fix is automatically issued afer a
 -.B lunar update.
 +Check and fix all modules and internal state of lunar. Four methods are available.  The methods can be toggled using lunar\->Option\->Integrity Checking.  Automatic fixing after an update attempt is controlled by AUTOFIX.
- .IP 
- .I "Find Check"
- .IP 

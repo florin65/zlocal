@@ -1,0 +1,14 @@
+         MODULE=meson
+        VERSION=1.13.0
+         SOURCE=$MODULE-$VERSION.tar.gz
+     SOURCE_URL=https://github.com/mesonbuild/meson/releases/download/${VERSION}/
+     SOURCE_VFY=sha256:9c689a80a73bd51d98868f463f3554a64e4def838a609c2bfd223f048b0c2d02
+       WEB_SITE=http://mesonbuild.com/
+           TYPE=python3
+        ENTERED=20160429
+        UPDATED=20261221
+          SHORT="The meson build system"
+
+cat << EOF
+Meson is a project to create the best possible next-generation build system.
+EOF

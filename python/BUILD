@@ -1,21 +1,14 @@
 OPTS+=" --enable-shared \
         --enable-ipv6 \
-        --enable-optimizations \
-        --with-lto \
         --with-system-expat \
         --with-computed-gotos \
-        --without-ensurepip \
-        --with-tzpath=/usr/share/zoneinfo"
+        --without-ensurepip"
 
 _BASEVER=${VERSION%.*}
 _PYDESTDIR=$SOURCE_DIRECTORY/__pythondest3
 mkdir -p $_PYDESTDIR &&
 
 default_config &&
-
-# PGO should be done with -O3   CFLAGS="${CFLAGS/-O2/-O3} -ffat-lto-objects"
-CFLAGS="${CFLAGS/-O2/-O3} -ffat-lto-objects"
-
 make build_all EXTRA_CFLAGS="$CFLAGS" &&
 
 # Avoid rebuild on make install
@@ -30,13 +23,12 @@ ln -sf pydoc3 "$_PYDESTDIR"/usr/bin/pydoc &&
 ln -sf python${_BASEVER}.1 "$_PYDESTDIR"/usr/share/man/man1/python.1 &&
 ln -sf python-${_BASEVER}.pc "$_PYDESTDIR"/usr/lib/pkgconfig/python3.pc &&
 
-# Some useful "stuff"
 install -dm755 "$_PYDESTDIR"/usr/lib/python${_BASEVER}/Tools/{i18n,scripts} &&
 install -m755 $SOURCE_DIRECTORY/Tools/i18n/{msgfmt,pygettext}.py "$_PYDESTDIR"/usr/lib/python${_BASEVER}/Tools/i18n/ &&
 install -m755 $SOURCE_DIRECTORY/Tools/scripts/{README,*.py} "$_PYDESTDIR"/usr/lib/python${_BASEVER}/Tools/scripts/ &&
 
 prepare_install &&
-cp -rfv --remove-destination "$_PYDESTDIR"/* / &&
+install_destdir "$_PYDESTDIR" &&
 
 # Remove tests
 rm -rf "/usr/lib/python${_BASEVER}"/{test,ctypes/test,distutils/tests,idlelib/idle_test,lib2to3/tests,sqlite3/test,tkinter/test,unittest/test}
